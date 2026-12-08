@@ -1,0 +1,41 @@
+[
+    {
+        "id": "cand_20260303_001",
+        "prenom": "Lucas",
+        "nom": "Bernard",
+        "email": "lucas.bernard.rt@mail-etudiant.fr",
+        "telephone": "06 42 18 75 90",
+        "formation": "BUT Réseaux & Télécommunications (3e année — Parcours Cybersécurité)",
+        "motivation": "Madame, Monsieur,\n\nActuellement étudiant en 3e année de BUT Réseaux & Télécommunications à l'IUT Lyon 1, je vous soumets ma candidature pour le stage d'Administrateur Réseaux & Systèmes de 4 mois au sein de NexaNet IT.\n\nLors de mon précédent stage en ESN et de mes projets universitaires, j'ai eu l'opportunité de configurer des architectures VLAN sur switches Cisco, de déployer un cluster Proxmox VE protégé par des pare-feu OPNsense en haute disponibilité et de superviser des équipements via Zabbix. Votre positionnement sur l'infogérance d'infrastructures critiques correspond pleinement à mon projet professionnel.\n\nRigoureux, curieux et à l'aise sous Linux comme sous Windows Server, je serais ravi d'échanger avec votre équipe technique lors d'un entretien.",
+        "cv_filename": "cv_lucas_bernard.pdf",
+        "cv_original_name": "CV_Lucas_Bernard_BUT_RT.pdf",
+        "cv_size": 6311,
+        "submitted_at": "2026-03-03 10:14:22"
+    },
+    {
+        "id": "cand_20260305_002",
+        "prenom": "Camille",
+        "nom": "Moreau",
+        "email": "camille.moreau.pro@mail-univ.fr",
+        "telephone": "06 78 51 34 12",
+        "formation": "Licence Pro Administration et Sécurité des Systèmes et Réseaux",
+        "motivation": "Bonjour,\n\nÉtudiante en Licence Professionnelle Administration et Sécurité des Systèmes et Réseaux après un BTS SIO option SISR, je recherche un stage de fin d'études de 4 mois me permettant de monter en compétence sur l'administration d'infrastructures d'entreprise.\n\nJ'ai déjà travaillé sur la migration de serveurs virtualisés (VMware et Proxmox), la refonte de stratégies de sauvegarde Veeam 3-2-1 ainsi que le durcissement de services web Linux. Les missions proposées par NexaNet IT — mêlant pare-feu, virtualisation, sauvegardes et support niveau 2 — représentent exactement le cadre technique dans lequel je souhaite m'investir.\n\nJe reste à votre disposition pour tout complément d'information et pour un entretien.",
+        "cv_filename": "cv_camille_moreau.pdf",
+        "cv_original_name": "CV_Camille_Moreau_LicencePro_Reseaux.pdf",
+        "cv_size": 6368,
+        "submitted_at": "2026-03-05 15:42:09"
+    },
+    {
+        "id": "cand_20260308_003",
+        "prenom": "Yassine",
+        "nom": "Benali",
+        "email": "yassine.benali.sisr@mail-campus.fr",
+        "telephone": "07 63 29 88 04",
+        "formation": "BTS SIO option SISR (2e année)",
+        "motivation": "Madame, Monsieur,\n\nActuellement en 2e année de BTS SIO option SISR à Lyon, je souhaite rejoindre l'équipe technique de NexaNet IT pour mon stage de 4 mois en administration réseaux et systèmes.\n\nMon stage au sein de la DSI de Saint-Priest ainsi que mes ateliers techniques sur Proxmox, pfSense et Active Directory m'ont permis d'acquérir de solides bases opérationnelles en brassage, adressage IP, déploiement de serveurs et gestion d'incidents. Très motivé par le terrain et l'apprentissage continu, je souhaite contribuer efficacement au maintien en condition opérationnelle de vos plateformes clients.\n\nDans l'attente de votre retour, je vous prie d'agréer mes salutations distinguées.",
+        "cv_filename": "cv_yassine_benali.pdf",
+        "cv_original_name": "CV_Yassine_Benali_BTS_SIO_SISR.pdf",
+        "cv_size": 6339,
+        "submitted_at": "2026-03-08 11:27:45"
+    }
+]
