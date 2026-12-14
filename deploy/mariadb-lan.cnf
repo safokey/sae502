@@ -1,0 +1,14 @@
+# =============================================================================
+# Configuration MariaDB pour écoute sur le LAN — NexaNet IT
+# =============================================================================
+# À copier dans : /etc/mysql/mariadb.conf.d/99-nexanet-lan.cnf
+# (fait automatiquement par `sudo bash deploy/setup-db.sh`)
+# =============================================================================
+
+[mysqld]
+# Écoute sur l'interface LAN du serveur BDD
+bind-address       = 10.42.5.207
+port               = 3306
+
+# Autorise le transfert confortable de pièces jointes BLOB jusqu'à 16 Mo
+max_allowed_packet = 32M

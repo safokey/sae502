@@ -1,0 +1,98 @@
+# =============================================================================
+# Exemple de configuration Nginx HTTPS + PHP-FPM — NexaNet IT
+# (Voir aussi deploy/nginx.conf utilisé directement par deploy/setup-web.sh)
+# =============================================================================
+# Serveur Web Nginx : 10.43.5.200
+# Serveur BDD LAN   : 10.42.5.207
+# =============================================================================
+
+server {
+    listen 80 default_server;
+    listen [::]:80 default_server;
+    server_name 10.43.5.200 recrutement.nexanet-it.local _;
+
+    return 301 https://$host$request_uri;
+}
+
+server {
+    listen 443 ssl default_server;
+    listen [::]:443 ssl default_server;
+    server_name 10.43.5.200 recrutement.nexanet-it.local _;
+
+    root /var/www/nexanet-recrutement;
+    index index.php;
+
+    ssl_certificate     /etc/ssl/certs/nexanet-recrutement.crt;
+    ssl_certificate_key /etc/ssl/private/nexanet-recrutement.key;
+
+    ssl_protocols TLSv1.2 TLSv1.3;
+    ssl_prefer_server_ciphers off;
+    ssl_session_cache shared:SSL:10m;
+    ssl_session_timeout 1d;
+
+    client_max_body_size 10M;
+
+    add_header X-Frame-Options "SAMEORIGIN" always;
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+
+    access_log /var/log/nginx/nexanet-recrutement.access.log;
+    error_log  /var/log/nginx/nexanet-recrutement.error.log;
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+
+    location ^~ /data/ {
+        deny all;
+        return 403;
+    }
+
+    location ^~ /deploy/ {
+        deny all;
+        return 403;
+    }
+
+    location ^~ /uploads/ {
+        deny all;
+        return 403;
+    }
+
+    location = /config.php {
+        deny all;
+        return 403;
+    }
+
+    location ~ /\. {
+        deny all;
+        return 404;
+    }
+
+    location ^~ /assets/ {
+        expires 7d;
+        add_header Cache-Control "public, no-transform";
+        add_header X-Content-Type-Options "nosniff" always;
+    }
+
+    # (Optionnel) Restreindre l'accès à admin.php au réseau LAN 10.42.5.0/24 :
+    # location = /admin.php {
+    #     allow 10.42.5.0/24;
+    #     deny all;
+    #     include snippets/fastcgi-php.conf;
+    #     fastcgi_pass unix:/run/php/php8.3-fpm.sock;
+    #     fastcgi_param SCRIPT_FILENAME $realpath_root$fastcgi_script_name;
+    # }
+
+    location ~ \.php$ {
+        include snippets/fastcgi-php.conf;
+        fastcgi_pass unix:/run/php/php8.3-fpm.sock;
+        fastcgi_param SCRIPT_FILENAME $realpath_root$fastcgi_script_name;
+
+        # Alternative au fichier .env :
+        # fastcgi_param DB_HOST 10.42.5.207;
+        # fastcgi_param DB_PORT 3306;
+        # fastcgi_param DB_NAME nexanet_recrutement;
+        # fastcgi_param DB_USER nexanet_web;
+        # fastcgi_param DB_PASS "NexaDB_2026!";
+    }
+}

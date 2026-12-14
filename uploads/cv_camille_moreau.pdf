@@ -1,0 +1,152 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 5657 >>
+stream
+0.059 0.090 0.165 rg
+0 722 595 120 re f
+0.145 0.388 0.922 rg
+0 718 595 4 re f
+1 1 1 rg
+BT /F2 21 Tf 45 796 Td (Camille Moreau) Tj ET
+0.75 0.86 1.0 rg
+BT /F1 12 Tf 45 774 Td (\311tudiante Licence Pro Administration et S\351curit\351 des Syst\350mes et R\351seaux) Tj ET
+0.88 0.92 0.98 rg
+BT /F1 9.5 Tf 45 748 Td (camille.moreau.pro@mail-univ.fr  |  06 78 51 34 12  |  Lyon 3e \(69\)) Tj ET
+BT /F1 9.5 Tf 45 733 Td (Recherche un stage de fin d'\351tudes de 4 mois \227 Administration Syst\350mes, R\351seaux & Sauvegardes) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11.5 Tf 45 684 Td (PROFIL) Tj ET
+0.85 0.89 0.94 RG 0.8 w
+45 679 m 550 679 l S
+0.18 0.22 0.28 rg
+BT /F1 9.8 Tf 45 663 Td (\311tudiante rigoureuse en Licence Professionnelle Administration et S\351curit\351 des Syst\350mes et) Tj ET
+BT /F1 9.8 Tf 45 649.5 Td (R\351seaux \(ASSR\). Forte d'une premi\350re exp\351rience en support infrastructure et virtualisation,) Tj ET
+BT /F1 9.8 Tf 45 636.0 Td (je ma\356trise l'administration mixte Linux/Windows, les politiques de sauvegarde et la) Tj ET
+BT /F1 9.8 Tf 45 622.5 Td (s\351curisation de services d'entreprise.) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11.5 Tf 45 597.0 Td (FORMATION) Tj ET
+0.85 0.89 0.94 RG 0.8 w
+45 592.0 m 550 592.0 l S
+0.06 0.09 0.16 rg
+BT /F2 10 Tf 45 576.0 Td (Licence Professionnelle Administration et S\351curit\351 des Syst\350mes et R\351seaux) Tj ET
+0.39 0.45 0.55 rg
+BT /F1 9 Tf 425 576.0 Td (2025 - 2026) Tj ET
+0.30 0.35 0.43 rg
+BT /F1 9.4 Tf 45 563.0 Td (Universit\351 Claude Bernard Lyon 1 \227 Services r\351seaux critiques, s\351curit\351 syst\350me,) Tj ET
+BT /F1 9.4 Tf 45 549.5 Td (virtualisation haute disponibilit\351 et gouvernance IT.) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 10 Tf 45 532.0 Td (BTS Services Informatiques aux Organisations \227 Option SISR) Tj ET
+0.39 0.45 0.55 rg
+BT /F1 9 Tf 425 532.0 Td (2023 - 2025) Tj ET
+0.30 0.35 0.43 rg
+BT /F1 9.4 Tf 45 519.0 Td (Lyc\351e Jacques Brel, V\351nissieux \227 Admis avec f\351licitations du jury.) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11.5 Tf 45 495.5 Td (COMP\311TENCES TECHNIQUES) Tj ET
+0.85 0.89 0.94 RG 0.8 w
+45 490.5 m 550 490.5 l S
+0.06 0.09 0.16 rg
+BT /F2 9.6 Tf 45 474.5 Td (Syst\350mes :) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.6 Tf 175 474.5 Td (Windows Server 2019/2022 \(AD DS, DNS, DHCP, WSUS\), Linux) Tj ET
+BT /F1 9.6 Tf 175 461.0 Td (Debian/Rocky Linux, Nginx, Apache, Samba.) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 9.6 Tf 45 445.5 Td (Virtualisation & Backup :) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.6 Tf 175 445.5 Td (VMware vSphere/ESXi, Proxmox VE, Veeam Backup & Replication,) Tj ET
+BT /F1 9.6 Tf 175 432.0 Td (BorgBackup, plan de reprise \(PRA\).) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 9.6 Tf 45 416.5 Td (R\351seaux & S\351curit\351 :) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.6 Tf 175 416.5 Td (FortiGate \(bases\), pfSense, VLAN, routage inter-VLAN, VPN SSL/IPsec,) Tj ET
+BT /F1 9.6 Tf 175 403.0 Td (certificats TLS / PKI.) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 9.6 Tf 45 387.5 Td (Outils & Automatisation :) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.6 Tf 175 387.5 Td (PowerShell, Bash, Ansible \(playbooks de base\), GLPI, Centreon,) Tj ET
+BT /F1 9.6 Tf 175 374.0 Td (documentation technique.) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11.5 Tf 45 348.5 Td (EXP\311RIENCES ET PROJETS TECHNIQUES) Tj ET
+0.85 0.89 0.94 RG 0.8 w
+45 343.5 m 550 343.5 l S
+0.06 0.09 0.16 rg
+BT /F2 10 Tf 45 327.5 Td (Stage Administratrice Syst\350mes Junior \227 Groupe Vercors Logistique) Tj ET
+0.39 0.45 0.55 rg
+BT /F1 9 Tf 425 327.5 Td (Janv. - Mars 2025) Tj ET
+0.145 0.388 0.922 rg
+48 316.0 3 3 re f
+0.18 0.22 0.28 rg
+BT /F1 9.6 Tf 58 314.0 Td (Migration de 4 serveurs de fichiers vers une infrastructure virtualis\351e et r\351vision des) Tj ET
+BT /F1 9.6 Tf 58 300.5 Td (droits NTFS/AD.) Tj ET
+0.145 0.388 0.922 rg
+48 287.0 3 3 re f
+0.18 0.22 0.28 rg
+BT /F1 9.6 Tf 58 285.0 Td (Audit et refonte des t\342ches Veeam Backup avec externalisation chiffr\351e et tests de) Tj ET
+BT /F1 9.6 Tf 58 271.5 Td (restauration document\351s.) Tj ET
+0.145 0.388 0.922 rg
+48 258.0 3 3 re f
+0.18 0.22 0.28 rg
+BT /F1 9.6 Tf 58 256.0 Td (Traitement des incidents r\351seaux et postes utilisateurs via GLPI \(r\351solution de plus de) Tj ET
+BT /F1 9.6 Tf 58 242.5 Td (140 tickets\).) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 10 Tf 45 223.0 Td (Projet Tutor\351 \227 Durcissement d'une DMZ d'entreprise) Tj ET
+0.39 0.45 0.55 rg
+BT /F1 9 Tf 425 223.0 Td (Nov. 2025 - F\351v. 2026) Tj ET
+0.145 0.388 0.922 rg
+48 211.5 3 3 re f
+0.18 0.22 0.28 rg
+BT /F1 9.6 Tf 58 209.5 Td (Mise en place d'un reverse proxy Nginx avec TLS 1.3, fail2ban et centralisation des) Tj ET
+BT /F1 9.6 Tf 58 196.0 Td (journaux \(rsyslog\).) Tj ET
+0.145 0.388 0.922 rg
+48 182.5 3 3 re f
+0.18 0.22 0.28 rg
+BT /F1 9.6 Tf 58 180.5 Td (R\351daction du dossier d'architecture technique \(DAT\) et des fiches de rem\351diation.) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11.5 Tf 45 155.0 Td (LANGUES ET CERTIFICATIONS) Tj ET
+0.85 0.89 0.94 RG 0.8 w
+45 150.0 m 550 150.0 l S
+0.145 0.388 0.922 rg
+48 136.0 3 3 re f
+0.18 0.22 0.28 rg
+BT /F1 9.6 Tf 58 134.0 Td (Certifications : ANSSI SecNumAcad\351mie, Stormshield CSNA \(initiation\).) Tj ET
+0.145 0.388 0.922 rg
+48 120.5 3 3 re f
+0.18 0.22 0.28 rg
+BT /F1 9.6 Tf 58 118.5 Td (Langues : Fran\347ais \(natif\), Anglais professionnel \(B2\), Espagnol \(notions\).) Tj ET
+0.145 0.388 0.922 rg
+48 105.0 3 3 re f
+0.18 0.22 0.28 rg
+BT /F1 9.6 Tf 58 103.0 Td (Qualit\351s : Esprit d'analyse, qualit\351 r\351dactionnelle, sens du service et travail en) Tj ET
+BT /F1 9.6 Tf 58 89.5 Td (\351quipe.) Tj ET
+0.55 0.60 0.68 rg
+BT /F1 8 Tf 45 28 Td (CV candidat \227 Camille Moreau \227 Candidature Stage Administrateur R\351seaux & Syst\350mes \(NexaNet IT\)) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000354 00000 n 
+0000000456 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6164
+%%EOF
