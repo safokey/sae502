@@ -1436,3 +1436,96 @@ textarea:focus {
         min-width: 100%;
     }
 }
+
+/* ============================================================================
+ * Console de débogage SQL (DB_DEBUG=1)
+ * ============================================================================ */
+
+.sql-debug-panel {
+    margin-top: 2rem;
+    border: 1px dashed var(--border-medium);
+    background: var(--bg-subtle);
+}
+
+.sql-debug-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.9rem;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.sql-debug-header h2 {
+    margin: 0.25rem 0 0.35rem;
+    font-size: 1.1rem;
+    color: var(--navy-900);
+}
+
+.sql-debug-meta {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.sql-debug-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.sql-debug-entry {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-light);
+    border-left: 4px solid var(--success-600);
+    border-radius: var(--radius-sm);
+    padding: 0.8rem 0.95rem;
+}
+
+.sql-debug-entry.sql-debug-err {
+    border-left-color: var(--danger-600);
+    background: var(--danger-50);
+}
+
+.sql-debug-entry-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.sql-debug-timing {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.sql-debug-sql {
+    margin: 0 0 0.5rem;
+    padding: 0.55rem 0.75rem;
+    background: var(--navy-950);
+    color: #e2e8f0;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    line-height: 1.45;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.sql-debug-result {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+}
+
+.sql-debug-error {
+    margin-top: 0.45rem;
+    font-size: 0.86rem;
+    color: var(--danger-700);
+    word-break: break-word;
+}
