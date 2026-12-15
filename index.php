@@ -31,6 +31,9 @@ try {
 } catch (Throwable $e) {
     error_log('[NexaNet][index.php] Erreur de connexion BDD : ' . $e->getMessage());
     $dbError = 'Connexion à la base de données du LAN impossible. Vérifiez la configuration (.env) et l\'accessibilité du serveur SQL.';
+    if (is_db_debug_enabled()) {
+        $dbError .= ' Détail SQL : ' . format_db_exception($e);
+    }
 }
 
 $portalOpen = $settings['portal_open'];
@@ -169,11 +172,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         'success',
                         'Merci ' . $old['prenom'] . ' ! Votre candidature et votre document ont bien été transmis à l\'équipe recrutement de ' . APP_CONFIG['company_name'] . '.'
                     );
+                    stash_sql_debug_for_redirect();
                     header('Location: index.php#candidature');
                     exit;
                 } catch (Throwable $e) {
                     error_log('[NexaNet][index.php] Échec INSERT candidature : ' . $e->getMessage());
-                    $errors[] = 'Impossible d\'enregistrer la candidature dans la base de données du LAN. Veuillez réessayer ultérieurement.';
+                    $insertErr = 'Impossible d\'enregistrer la candidature dans la base de données du LAN. Veuillez réessayer ultérieurement.';
+                    if (is_db_debug_enabled()) {
+                        $insertErr .= ' Détail SQL : ' . format_db_exception($e);
+                    }
+                    $errors[] = $insertErr;
                 }
             }
         }
@@ -672,6 +680,8 @@ $csrfToken = get_csrf_token();
                 </div>
             <?php endif; ?>
         </section>
+
+        <?= render_sql_debug_panel('index.php') ?>
     </main>
 
     <!-- Pied de page -->

@@ -42,7 +42,11 @@ if (
     } catch (Throwable $e) {
         error_log('[NexaNet][admin.php] Erreur lecture CV en BDD : ' . $e->getMessage());
         http_response_code(503);
-        exit('Base de données indisponible.');
+        $msg = 'Base de données indisponible.';
+        if (is_db_debug_enabled()) {
+            $msg .= ' Détail SQL : ' . format_db_exception($e);
+        }
+        exit($msg);
     }
 
     if ($found === null) {
@@ -189,9 +193,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 }
             } catch (Throwable $e) {
                 error_log('[NexaNet][admin.php] Erreur update_portal : ' . $e->getMessage());
-                set_flash('error', 'Erreur lors de la mise à jour de la table `settings` sur la base du LAN.');
+                $msg = 'Erreur lors de la mise à jour de la table `settings` sur la base du LAN.';
+                if (is_db_debug_enabled()) {
+                    $msg .= ' Détail SQL : ' . format_db_exception($e);
+                }
+                set_flash('error', $msg);
             }
 
+            stash_sql_debug_for_redirect();
             header('Location: admin.php');
             exit;
         }
@@ -210,9 +219,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 }
             } catch (Throwable $e) {
                 error_log('[NexaNet][admin.php] Erreur delete_candidature : ' . $e->getMessage());
-                set_flash('error', 'Erreur lors de la suppression en base de données.');
+                $msg = 'Erreur lors de la suppression en base de données.';
+                if (is_db_debug_enabled()) {
+                    $msg .= ' Détail SQL : ' . format_db_exception($e);
+                }
+                set_flash('error', $msg);
             }
 
+            stash_sql_debug_for_redirect();
             header('Location: admin.php');
             exit;
         }
@@ -242,6 +256,9 @@ if ($isAuthenticated) {
     } catch (Throwable $e) {
         error_log('[NexaNet][admin.php] Erreur lecture BDD : ' . $e->getMessage());
         $dbError = 'Impossible de joindre la base de données du LAN (' . get_db_config()['host'] . '). Vérifiez `.env`, le pare-feu et le service MariaDB.';
+        if (is_db_debug_enabled()) {
+            $dbError .= ' Détail SQL : ' . format_db_exception($e);
+        }
     }
 }
 
@@ -639,6 +656,8 @@ $candidaturesCount = count($candidatures);
                 </div>
             <?php endif; ?>
         </section>
+
+        <?= render_sql_debug_panel('admin.php') ?>
     </main>
 <?php endif; ?>
 
